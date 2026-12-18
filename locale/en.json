@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Side back-to-bottom button",
+    "description": "Moves the chat's Back to bottom button into the right gutter so it no longer covers message text. Clicking it still scrolls to the bottom; narrow layouts fall back to the shipped position."
+  }
+}

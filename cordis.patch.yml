@@ -1,0 +1,3 @@
+- insert:
+    - id: scroll-button-side
+      name: '@local/scroll-button-side'
