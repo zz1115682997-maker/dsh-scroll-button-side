@@ -39,3 +39,7 @@
 - 为浮层控件建立“不得遮挡正文”的布局规则，侧面板、窄屏和宽度拖拽手柄一起考虑。
 
 在官方内置之前，这个仓库先作为一个可安装的小插件存在。由于它依赖当前版本的样式类名，DSH 升级后需要重新检查位置；欢迎提 issue 或 PR。
+
+## 上游记录
+
+- DeepSeek Harness 目前关闭了 GitHub Issues，官方贡献指南要求在 GitHub Discussions 反馈问题和想法；本项已发到 Ideas 分类：<https://github.com/deepseek-ai/deepseek-harness/discussions/16053>。仓库已添加 `dsh-plugin` 主题，方便社区检索。

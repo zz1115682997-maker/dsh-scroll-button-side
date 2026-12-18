@@ -32,6 +32,7 @@
 ## 文档
 
 - [小巧思：回到底部按钮不遮挡正文](docs/IDEA.md)
+- [DSH 上游讨论帖](https://github.com/deepseek-ai/deepseek-harness/discussions/16053)
 
 ## 作者
 
